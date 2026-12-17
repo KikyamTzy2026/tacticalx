@@ -1,0 +1,16 @@
+{
+  "name": "tactical-strike-online",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Browser 3D FPS multiplayer: Three.js client (Vercel) + authoritative Node/Socket.IO server + Neon PostgreSQL",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "migrate": "npm --prefix server run migrate",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build:client": "npm --prefix client run build",
+    "start": "node server/src/index.js",
+    "test": "npm --prefix server test"
+  }
+}

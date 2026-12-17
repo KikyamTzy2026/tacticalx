@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tactical Strike Online</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div id="hud" class="hidden">
+    <div id="crosshair"><i class="ch t"></i><i class="ch b"></i><i class="ch l"></i><i class="ch r"></i></div>
+    <div id="hitmarker"></div>
+    <div id="scope" class="hidden"><div class="sv"></div><div class="sh"></div></div>
+    <div id="topbar"><div class="score red" id="sRed">0</div><div id="timer">10:00</div><div class="score blue" id="sBlue">0</div></div>
+    <div id="killfeed"></div>
+    <div id="bl"><div id="hp">100</div><div id="hpbar"><i></i></div><div id="invuln"></div></div>
+    <div id="br"><div id="wname"></div><div id="ammo"><b id="mag">0</b><span id="res">/ 0</span></div><div id="reloading"></div><div id="wslots"></div></div>
+    <div id="banner"></div>
+    <div id="death" class="hidden"><div class="big">ELIMINATED</div><div id="killer"></div><div id="respawn"></div><div id="loadoutHint"></div></div>
+    <div id="pause" class="hidden"><div class="box"><h2>CLICK TO PLAY</h2>
+      <p>WASD move · Mouse aim · LMB fire · RMB aim · R reload · Space jump<br/>1/2/Q switch weapon · Tab scoreboard · Esc release mouse</p>
+      <button id="leaveBtn" class="btn ghost">Leave match</button></div></div>
+    <div id="scoreboard" class="hidden"></div>
+    <div id="fps" class="hidden"></div>
+    <div id="results" class="hidden"></div>
+  </div>
+
+  <div id="ui"></div>
+  <div id="toasts"></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+# Render Blueprint for the persistent multiplayer server (Dashboard -> New -> Blueprint).
+services:
+  - type: web
+    name: tactical-strike-server
+    runtime: node
+    plan: free            # free instances sleep after inactivity - use "starter" for a always-on game server
+    buildCommand: npm --prefix server install --omit=dev && npm --prefix server run migrate
+    startCommand: node server/src/index.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATABASE_URL
+        sync: false       # paste your Neon connection string in the Render dashboard
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CLIENT_URL
+        sync: false       # e.g. https://your-game.vercel.app
+      - key: NODE_VERSION
+        value: 22
